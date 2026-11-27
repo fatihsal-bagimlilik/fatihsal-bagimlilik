@@ -1,0 +1,7 @@
+- 👋 Hi, I'm **Fatih Şal** (Dr.), a psychologist and counsellor educator.
+- 🎓 I work at **Ordu University**, Faculty of Education, Department of Guidance and Psychological Counselling. My research interests are *addiction* 🧪, *learning* 🧠 and *self-discipline* 📚.
+- 🔬 I study tolerance and withdrawal in addiction with associative learning models — my PhD at the University of Leicester used the planarian (*Schmidtea mediterranea*) model.
+- 📱 My current work looks at the causes and cognitive consequences of **problematic social media use** as a behavioural addiction.
+- 🤝 I'm open to research collaborations in addiction, learning and digital wellbeing.
+- 🌐 Website: [fatifizme-rgb.github.io](https://fatifizme-rgb.github.io) · ORCID: [0000-0001-6132-7582](https://orcid.org/0000-0001-6132-7582)
+- 📫 You can contact me via email at [fatifizme@gmail.com](mailto:fatifizme@gmail.com).
